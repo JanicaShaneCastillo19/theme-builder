@@ -1,0 +1,121 @@
+:root {
+  --primary: #4e9af1;
+  --secondary: #f14e9a;
+  --bg-gradient: linear-gradient(135deg,var(--primary),var(--secondary));
+  --font: 'Roboto', sans-serif;
+  --radius: 16px;
+  --text: #000;
+  --panel-bg: #ffffffcc;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg-gradient);
+  color: var(--text);
+  transition: background .4s ease, color .3s;
+}
+
+header, footer {
+  text-align: center;
+  padding: 20px;
+  color: #fff;
+  background: rgba(0,0,0,0.25);
+}
+
+.builder {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 30px auto;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.panel {
+  flex: 1 1 260px;
+  background: var(--panel-bg);
+  padding: 20px;
+  border-radius: var(--radius);
+  backdrop-filter: blur(6px);
+}
+
+.panel label {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+.panel select,
+.panel input[type="color"],
+.panel input[type="range"] {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.preview {
+  flex: 2 1 500px;
+  background: var(--panel-bg);
+  padding: 40px;
+  border-radius: var(--radius);
+  backdrop-filter: blur(6px);
+  outline: none;
+  cursor: text;
+}
+
+.preview h2 { margin-top: 0; }
+
+button.sample {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: var(--primary);
+  border: none;
+  border-radius: var(--radius);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity .3s;
+}
+button.sample:hover { opacity: 0.85; }
+
+body.dark {
+  --text: #eee;
+  --panel-bg: #00000066;
+}
+
+/* Layout Presets */
+.preview.hero { text-align: center; }
+.preview.card { max-width: 400px; margin: auto; }
+.preview.minimal { background: transparent; border: 2px dashed var(--primary); }
+
+/* ===== Modal ===== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 99;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: var(--panel-bg);
+  color: var(--text);
+  border-radius: var(--radius);
+  max-width: 400px;
+  margin: 10% auto;
+  padding: 20px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  font-size: 28px;
+  cursor: pointer;
+}

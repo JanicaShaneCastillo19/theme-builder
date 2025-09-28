@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Theme Builder Pro</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts loader -->
+  <link id="dynamicFont" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1>Theme Builder Pro 🌟</h1>
+    <p>Design. Type. Play with live themes.</p>
+  </header>
+
+  <main class="builder">
+    <aside class="panel">
+      <h2>Controls</h2>
+
+      <label>Primary Color
+        <input type="color" id="primaryColor" value="#4e9af1">
+      </label>
+
+      <label>Secondary Color
+        <input type="color" id="secondaryColor" value="#f14e9a">
+      </label>
+
+      <label>Background Gradient
+        <select id="bgGradient">
+          <option value="linear-gradient(135deg,var(--primary),var(--secondary))">Dual Tone</option>
+          <option value="linear-gradient(135deg,#f6d365,#fda085)">Sunset</option>
+          <option value="linear-gradient(135deg,#a1c4fd,#c2e9fb)">Sky</option>
+        </select>
+      </label>
+
+      <label>Google Font
+        <select id="googleFont">
+          <option value="Roboto">Roboto</option>
+          <option value="Poppins">Poppins</option>
+          <option value="Lobster">Lobster</option>
+          <option value="Playfair Display">Playfair Display</option>
+        </select>
+      </label>
+
+      <label>Layout Preset
+        <select id="layoutPreset">
+          <option value="default">Default</option>
+          <option value="card">Card</option>
+          <option value="hero">Hero</option>
+          <option value="minimal">Minimal</option>
+        </select>
+      </label>
+
+      <label>Corner Radius
+        <input type="range" id="radius" min="0" max="40" value="16">
+      </label>
+
+      <button id="toggleDark">🌙 Dark / Light</button>
+    </aside>
+
+    <section class="preview" id="previewArea" contenteditable="true">
+      <h2>Click & Type Your Headline Here</h2>
+      <p>Double-click anywhere to edit this content.</p>
+      <button class="sample" id="sampleBtn">Sample Button</button>
+    </section>
+  </main>
+
+  <!-- Modal for Sample Button -->
+  <div id="themeModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h3>Current Theme Settings</h3>
+      <p id="themeInfo"></p>
+    </div>
+  </div>
+
+  <footer>Made with ❤️ using VS Code</footer>
+  <script src="script.js"></script>
+</body>
+</html>
